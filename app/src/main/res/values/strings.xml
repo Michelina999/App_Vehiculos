@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Control de Vehículos</string>
+    <string name="agregar_vehiculo">Agregar Vehículo</string>
+    <string name="editar_vehiculo">Editar Vehículo</string>
+    <string name="agregar_servicio">Agregar Servicio</string>
+    <string name="editar_servicio">Editar Servicio</string>
+</resources>
