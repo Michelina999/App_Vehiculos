@@ -149,7 +149,7 @@ Para ejecutar el proyecto se requiere:
 1. Clonar el repositorio:
 
 ```bash
-git clone https://github.com/TU-USUARIO/AppVehiculos.git
+git clone https://github.com/Michelina999/App_Vehiculos.git
 ```
 
 2. Abrir el proyecto desde Android Studio.
